@@ -4,6 +4,14 @@
 # theme: methods | aquaporins | disorder
 # post: slug of the matching page in _posts (keeps old URLs alive)
 
+- title: "Good practices for molecular dynamics simulations in the era of FAIR data"
+  authors: "Adam Hospital, Miłosz Wieczór, Samia Aci-Sèche, Federica Battistini, Sudarshan Behera, Adam Bellaïche, Daniel Beltrán, Philip C. Biggin, Lars V. Bock, Massimiliano Bonomi, Charles L. Brooks, Giovanni Bussi, Paolo Carloni, Andrea Cavalli, Matthieu Chavent, Thomas Cheatham, Christophe Chipot, Preeti Choudhary, Raquel Gama Lima Costa, Franca Fraternali, Rodrigo Galindo-Murillo, Tatiana Galochkina, Vytautas Gapsys, James Gebbie-Rayet, Jean-Christophe Gelly, Josep Lluís Gelpí, Holger Gohlke, Oriol Gracia i Carmona, Bert L. de Groot, Isabell Louise Grothaus, Helmut Grubmüller, Xuhui Huang, Wonpil Im, Petter Johansson, Jas Kalayan, Yasaman Karami, Jens Kleinjung, Charles Laughton, Pengfei Li, Erik Lindahl, Charlotte I. Lynch, Alexander D. MacKerell, Davide Mandelli, Kenneth M. Merz, Santiago Movilla, Martí Municoy, Fathoni Musyaffa, Gábor Nagy, Pablo Navarro, Michael Shea O'Connor, Andreas Oxenfarth, Alberto Perez, Linda Phan, Pierre Poulain, Imesh Ranaweera, Harald Schwalbe, Israel Serrano-Chacón, Alexey K. Shaytan, Mateusz Sikora, Namindu de Silva, Paulo C. Telles de Souza, Jiři Šponer, Yuji Sugita, Donghyuk Suh, Iñaki Tuñón, Sameer Velankar, Anna Wacker, Carter J. Wilson, Yang Zhang, Kirill Zinovjev, Modesto Orozco"
+  venue: "WIREs Computational Molecular Science 16 (6), e70100"
+  year: 2026
+  doi: "10.1002/wcms.70100"
+  theme: methods
+  post: md-fair
+
 - title: "A transferable deprotonated tyrosine residue for Amber and CHARMM force fields"
   authors: "Carter J. Wilson, Bert L. de Groot"
   venue: "ChemRxiv"
